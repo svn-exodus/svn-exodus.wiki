@@ -2,7 +2,7 @@
 
 ## Research Search Missions
 
-In order to understand and record my thought process (and therefore those of the potential users of the tool that I am making), here are the queries for some searches that I have done whilst trying to solve this problem. Also, I have listed some useful resources that I have found during my research at the bottom of the page.
+In order to understand and record my thought process (and therefore those of the potential users of the tool that I am making), here are the queries for some searches that I have done whilst trying to solve this problem. Also, at the bottom of the page, I have listed some useful resources that I have found during my research.
 
 ### Internet Searches 
 
